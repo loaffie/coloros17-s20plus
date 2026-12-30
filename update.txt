@@ -1,4 +1,4 @@
-a1ZIks8hEJIG1HMWsyYlwAsXZiuK9baLW3um7Gf7VqQj+J5ycjYWWDWNtaP2wstI3YY9n67njMlGjGwdT2KuYKB4dio4IufJsEGX1Ai6fpeIDfJlfV/cDhtqpkzsw+PrpbPJUP9CPkW5yiwvIc4j4cKBapAO/cyqq3W6eJQvPNex8J90+HCNg3m/ofBDIMkt1crXSI7k8JprjAvE8xve44J9BKVRhj8bN1DUGLhIVpATf7N43mPjvKgWLSHpre+J43FOPlnF09F6CGUjTgZqVVZjO5wFmp+Gam6VeKoGX8Wq2uiSbBiS5in4s+Ufkt4XuEhZpRTl4gz7cHRxlHiVL0ejizCcnw70ttBbBOOUv7mwaxbTUZvWSg7QCOVEiVjuhS58lwMQjSfYfCySLZe3npatd+TuJOIZGJCOXFf2FTx34oimwu9lmMW9zSGK1e7DRSdF3DVK0Rlm9ZAaFG8qyOob0MTNZLJ4qgg8+fvsSDdG3dRAQxB7yNPIyC6oi79R
+j9xg3fwUacs946Px4ZntIgcKtghKISCsflhXhsjK1COzM6VLqpqmHutgqj7SLYuPJuL0xLrCoJ92yGOTlqOLOI8sJ/hSokrXKuXuiAmuoQhUVYzwaGE/gUxcpRNgWW01qwJVGA6K4mWdMrX4vABCAqPOBkpjFs1lCIGVJI4Pch1wvZurSgknn4EKKNW7fw9YbIarqcexJJvdsisPffBu/lwYi0/oP0WbmQ6PqXkCX/2lXMeiXv7DwttIfvSzFB8q5Cb9N76KPPyMpbRvjS+QnqjvFXMmCYibDFjV8tExlYLkv4EptGkxlk+PH+Pwf8xxGQVau7MwFlaxM4yicXLZAn7AsiGwvW9tkn7CUoQKJ9esCGrUFuoXxntzSfIDu/rqaCSmMF+PwCKJtC36fZ0SgrN8Qrb90pxLBmqK9y6iTMBpkfncH2xxRFK5jit+XwBTw39Ot8xGfOssbO1LysbuPzv0spLyYaW69d/vUuJhQzXEzo+O3StR5Ivf2jr2kiHX
 {
  "build": 33,
  "version": "1.0.5",
@@ -7,14 +7,21 @@ a1ZIks8hEJIG1HMWsyYlwAsXZiuK9baLW3um7Gf7VqQj+J5ycjYWWDWNtaP2wstI3YY9n67njMlGjGwd
    "title": "Fixed",
    "items": [
     "Google Play Store closing right after it opens",
-    "The gesture app crashing in the background after a restart"
+    "The gesture app crashing in the background after a restart",
+    "The first setup crashing after a clean install"
    ]
   },
   {
-   "title": "New since 1.0.3",
+   "title": "New",
    "items": [
     "Google Play Store is built in and takes the place of Aurora Store",
     "Google services start switched on after a clean install"
+   ]
+  },
+  {
+   "title": "Safer",
+   "items": [
+    "USB debugging (ADB) is off until you turn it on, and no longer has root"
    ]
   },
   {
@@ -41,6 +48,15 @@ a1ZIks8hEJIG1HMWsyYlwAsXZiuK9baLW3um7Gf7VqQj+J5ycjYWWDWNtaP2wstI3YY9n67njMlGjGwd
    "space": 5600000000,
    "from": [
     31
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.0.5-from-1.0.1.zip",
+   "size": 83292021,
+   "sha256": "cee25a6ec24c0ea27d5a9f890966ae8d706f01f2fe2439c6f0c3770c22669c15",
+   "space": 5600000000,
+   "from": [
+    29
    ]
   }
  ]
