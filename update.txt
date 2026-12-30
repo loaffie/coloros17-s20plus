@@ -1,21 +1,43 @@
-BPikJfObV9S507Iq4bp9LFG2pnzZnfYG5EqFGArRw9YY6QWeTh1foTmxWLLaoiMFlZ8n/lsOMMlphkA+Df69P/sIvhddVdtMT5T9It+Ua0gjPY7BAKnvF2K8BVfD8/cpLfLxUvhjjjUAvPHAy7UUt/FJCo3NvI68CPfehCVUiCfu3pt1GWliLiC8zpMQSQec4jovuiinYx76CEG9qxPwdjQsQP5CH22WvnghiS4puxK8jHjAyoRnndnbAa4xpSHrD7cTqt1T11Ni0DM8+ghpm3Wd24epSXaioZ0OYKyX4uzUpxL1huTwuEBPOKdHTScKuuDinS1DUuKwPtzlpOb4a8ctMGH6kLRlSf+SYOuUtHVOqFRPi6bQwbK2JKshToDSGATbhRksvpWA8GJdo6OfBt2WDg1GAtcBLecfIlZ7cxuQJMe27So3thWwFLf1BYkJ8Lv2E8DqwZn+eqNFKQ1lXW9PVjexx9eGHlQUQDfz/lazM2ZJOddsqwvEw17uFTcA
+a1ZIks8hEJIG1HMWsyYlwAsXZiuK9baLW3um7Gf7VqQj+J5ycjYWWDWNtaP2wstI3YY9n67njMlGjGwdT2KuYKB4dio4IufJsEGX1Ai6fpeIDfJlfV/cDhtqpkzsw+PrpbPJUP9CPkW5yiwvIc4j4cKBapAO/cyqq3W6eJQvPNex8J90+HCNg3m/ofBDIMkt1crXSI7k8JprjAvE8xve44J9BKVRhj8bN1DUGLhIVpATf7N43mPjvKgWLSHpre+J43FOPlnF09F6CGUjTgZqVVZjO5wFmp+Gam6VeKoGX8Wq2uiSbBiS5in4s+Ufkt4XuEhZpRTl4gz7cHRxlHiVL0ejizCcnw70ttBbBOOUv7mwaxbTUZvWSg7QCOVEiVjuhS58lwMQjSfYfCySLZe3npatd+TuJOIZGJCOXFf2FTx34oimwu9lmMW9zSGK1e7DRSdF3DVK0Rlm9ZAaFG8qyOob0MTNZLJ4qgg8+fvsSDdG3dRAQxB7yNPIyC6oi79R
 {
- "build": 32,
- "version": "1.0.4",
+ "build": 33,
+ "version": "1.0.5",
  "notes": [
   {
-   "title": "New",
+   "title": "Fixed",
+   "items": [
+    "Google Play Store closing right after it opens",
+    "The gesture app crashing in the background after a restart"
+   ]
+  },
+  {
+   "title": "New since 1.0.3",
    "items": [
     "Google Play Store is built in and takes the place of Aurora Store",
     "Google services start switched on after a clean install"
+   ]
+  },
+  {
+   "title": "Good to know",
+   "items": [
+    "Off-screen gestures you set up may need to be turned on again once"
    ]
   }
  ],
  "packages": [
   {
-   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.0.4-from-1.0.3.zip",
-   "size": 52211273,
-   "sha256": "d23ce7a5fb19e85629b2749c0625d3da4622ea089d2f36a725a7065f5b22fb76",
+   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.0.5-from-1.0.4.zip",
+   "size": 8580004,
+   "sha256": "06b04eb580ac0e71f85dff203bab412777dbe977c1e44b3c3a370bd4e52ba83e",
+   "space": 5600000000,
+   "from": [
+    32
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.0.5-from-1.0.3.zip",
+   "size": 57083927,
+   "sha256": "aa3073bc7ad0ac55f9a24bb1aace154898b8feaf77f5e71698ea61b279d839d9",
    "space": 5600000000,
    "from": [
     31
