@@ -1,0 +1,24 @@
+solK/YHEMnSgye2mjlazFe6aX5oBa82ch1GI4NhbcfbPj00CjAHrKa1G5cU/F7N5uAKV4tF7XOdnTqTWq/0RXQVLEMUrY8v3f5b41XaLYUe4mUYQ5cB12ZOJoqFTTZ60zYJ9KAVqVNcqdaTbQFl+e3zNTHravjIxRhiaAFx9TOVnJ0vjRiY60IOVmVWuy9MTBQy+37nEqw2LxS9Cxr7bwhaJFn1YebL3prfZGOWzDmUx2pfwKWYL9/zVybW/6Q9CtPhMLDc/8zA7nnIfZ1gJFMAo0Kt5ukZVLys/XaGO8gVd6Fwe7yOr5WTpQcj2Exn/tOoGjlz2qOQqYrAJMLzjZpBqOeBbIDfP7vE0m92oZOsiWoFp4+jrxScs+xPtQB/qKyvOG1APTLl0tinKeVEPej5qj87BPzZdJ3xG3ygIfJPEABOJljXYHu/KekwlF3kel4u+JkNKGwJeWcbMlB4mL6kr+o2cbOSI7TsFVLKfxbvO8nl4E+xDQDwDywTF8OBx
+{
+ "build": 29,
+ "version": "1.0.1",
+ "notes": [
+  {
+   "title": "Test",
+   "items": [
+    "This is a test update. It only changes the version number."
+   ]
+  }
+ ],
+ "packages": [
+  {
+   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.0.1.zip",
+   "size": 392801,
+   "sha256": "ddf18b05c28cbe0cd7be062f75afe124e1875fcf9ac014475c252623888f4d9e",
+   "space": 5600000000,
+   "from": [
+    28
+   ]
+  }
+ ]
+}
