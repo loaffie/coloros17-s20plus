@@ -1,55 +1,73 @@
-HQreNQx9o8AQ3+n6Pn4Ca2eetMYZNeqj+DjOHw68cm7kSWis1iBsnON9RG0+fOryjLwY9+LsObBIjxvrhgpBaFly2PoViuR+9tlAiKCHYFL4vUyVHrPLeISx5DpyxWpGAxLBsCcmu3nsoRNgi10o4/MxA2DBDo3C7/J293ZTDIx27M4qVHjJjMU+ISW6S7zNc7y8nGVHbbO1xqlUwP2Zt8QlvlWwpZD7yKpqyFfA6VvEETC7H/tufyqLsT+cMFZj0mNTyF20DXJByugzOTeOT3pDuTCWPPaMx5PuMnPZuVBCscSUUIPfkD1bDcgmp6hNd/xCu1CiQCfRmyQWiVMQ2wHb5p30+8qDJdseYWBXQGNfd3g4Wu2Ihl3ecmAg/e7J2NKBi6qzB1znPgnw3x/aaI9y0TiwBpvVDJ6mQ+8lAA1uK6jXlTwxkjUFndPFeycXOAqCS+zA5paMsycXWscvA2PioCD1tYk15Zz+A4f9+9dVCpdmeAdqLr3x1Z4Pwx2T
+CGC/spTb8w8RFLlsyDGfyhmvrNysgTg+U9mIbgdrmLJP5xhNB8B7nKY+5HIKlb6iai29osAkRrikD0JMtwVvFiKAW3H4wTptYa5JtBbvCaURyc1bcxxqRjGKex+9XJbcc6uclOqtHl1pROumG/bC2ms+CMZyDzvhlpTG0DLGctrroIFWjIcgy6I45+RKfKPrLGcQCk04R6c9YtX/ROX3iR27yIp70F3K8D8kCGssyRAbc5Keelhg2/kdQaMGAf1VtZNR1vi6jLI73VLyO2ukbUQ2S+sfnzfiu0rVC8TqCiACf8gYnkyi6H7d/kEleomQVGprEt1i2Mfp6DY8+w/w+KNfNh/0wXUpXJPETHVI9Yyf0hU+9U8Z4nSNOddySqVRnBhI8euLqIee5aozKRQ52xLHO2JD7icZtnZ7Ce/kVwT/MWmh6qNMnPbqIwMFfSf58snjrrUJCd3DWGTvE5/4ao1SSfvRsVEPAugncZXD466y2h1b4EwyjO8Qwfheqw9I
 {
- "build": 34,
- "version": "1.0.6",
+ "build": 43,
+ "version": "1.1.2",
  "notes": [
   {
-   "title": "Fixed",
+   "title": "new",
    "items": [
-    "Shizuku not starting unless \"Disable system optimization\" was on"
+    "smooth scrolling oui oui le animations: the processor bursts (busts) up for a moment when you touch the screen (woaaa)",
+    "the app you use get more processing yipe"
    ]
   },
   {
-   "title": "Good to know",
+   "title": "fixed (maybe)",
    "items": [
-    "If you turned that switch on for Shizuku, turn it off in Developer options and restart, because it can make the phone laggy",
-    "USB debugging (ADB) is off until you turn it on, and has no root",
-    "Updating from 1.0.3 or older also puts Google Play Store in the place of Aurora Store"
+    "phone discombobulating instantly when you start screen recording (cooked)",
+    "4K 60 video not zooming (haha zoom goes zooooOOOOOOOOOMMMM)"
+   ]
+  },
+  {
+   "title": "to let u to be informed meow",
+   "items": [
+    "4K 60 video zooms as it should (like a good boy",
+    "face unlock still needs improvements becos like u can use picture of ur face it still unlock broder oh noes",
+    "turn off disable system optimisations or something in developer settings Incase u turned it on for shizuku perhappenchance",
+    "updating from 1.0.3 or older also puts google Play Store in the place of aurora store cause I lowk got flamed for adding aurora 💔💔💔"
    ]
   }
  ],
  "packages": [
   {
-   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.0.6-from-1.0.5.zip",
-   "size": 442094,
-   "sha256": "0bf3709a6058ff927fb6924ebe7ec7bdb630ba17f767ed3591d09716fab0cbff",
+   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.1.2-from-1.0.6.zip",
+   "size": 232362,
+   "sha256": "9bfc9f178e71357750081fed75d33d07bb2dbb11541d617d2d7d5a96c441b1a6",
+   "space": 5600000000,
+   "from": [
+    34
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.1.2-from-1.0.5.zip",
+   "size": 557013,
+   "sha256": "b13e1cc9a8951e2aad0cc1242a63e9570826c4450b23862ec1d407df15b0571f",
    "space": 5600000000,
    "from": [
     33
    ]
   },
   {
-   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.0.6-from-1.0.4.zip",
-   "size": 9021263,
-   "sha256": "a2464e31b9a7d60e6bd82aac391c5a0c99de7b84e591565b80995e011384a932",
+   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.1.2-from-1.0.4.zip",
+   "size": 9136183,
+   "sha256": "98892e4f361cd42bdca4d3021f800a29552d666abcdb709fd58db517c47583b1",
    "space": 5600000000,
    "from": [
     32
    ]
   },
   {
-   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.0.6-from-1.0.3.zip",
-   "size": 57099933,
-   "sha256": "ac16fd105b13591e45c973ad786efaf4fc6d71f810427192663b0224a0e3f2c9",
+   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.1.2-from-1.0.3.zip",
+   "size": 57214855,
+   "sha256": "6807002cfa593f24ac636a87cd881a01a66bc8ccdfaf1d7191eaf97962d14adf",
    "space": 5600000000,
    "from": [
     31
    ]
   },
   {
-   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.0.6-from-1.0.1.zip",
-   "size": 83305980,
-   "sha256": "050d585e03393d21dd0bce32a628e0b68e70d6c7ea9c259937b0cd9a4508abc3",
+   "url": "https://raw.githubusercontent.com/loaffie/coloros17-s20plus/main/updates/ROM-update-1.1.2-from-1.0.1.zip",
+   "size": 83420899,
+   "sha256": "a61bb2bf51e38cd08b20311225f6cf386133419ebf4ead007f57f3b6bacf9a94",
    "space": 5600000000,
    "from": [
     29
